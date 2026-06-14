@@ -1,0 +1,11 @@
+C:\Users\snachi\Desktop\SPO\лабы\курс\курс\приложуха\bin\Debug\приложуха.exe.config
+C:\Users\snachi\Desktop\SPO\лабы\курс\курс\приложуха\bin\Debug\приложуха.exe
+C:\Users\snachi\Desktop\SPO\лабы\курс\курс\приложуха\bin\Debug\приложуха.pdb
+C:\Users\snachi\Desktop\SPO\лабы\курс\курс\приложуха\obj\Debug\приложуха.Properties.Resources.resources
+C:\Users\snachi\Desktop\SPO\лабы\курс\курс\приложуха\obj\Debug\приложуха.csproj.GenerateResource.cache
+C:\Users\snachi\Desktop\SPO\лабы\курс\курс\приложуха\obj\Debug\приложуха.csproj.CoreCompileInputs.cache
+C:\Users\snachi\Desktop\SPO\лабы\курс\курс\приложуха\obj\Debug\приложуха.exe
+C:\Users\snachi\Desktop\SPO\лабы\курс\курс\приложуха\obj\Debug\приложуха.pdb
+C:\Users\snachi\Desktop\SPO\лабы\курс\курс\приложуха\obj\Debug\приложуха.csproj.AssemblyReference.cache
+C:\Users\snachi\Desktop\SPO\лабы\курс\курс\приложуха\obj\Debug\приложуха.second.resources
+C:\Users\snachi\Desktop\SPO\лабы\курс\курс\приложуха\obj\Debug\приложуха.first.resources

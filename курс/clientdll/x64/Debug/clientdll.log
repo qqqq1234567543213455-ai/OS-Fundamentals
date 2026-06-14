@@ -1,0 +1,27 @@
+﻿  pch.cpp
+  dllmain.cpp
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(45,42): warning C4273: Receiving_message: несовместимое связывание dll
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(39,39): message : см. предыдущее определение "Receiving_message"
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(57,39): warning C4273: creating_mailslot: несовместимое связывание dll
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(37,39): message : см. предыдущее определение "creating_mailslot"
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(59,5): warning C4996: 'wcscpy': This function or variable may be unsafe. Consider using wcscpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(61,5): warning C4996: 'wcscpy': This function or variable may be unsafe. Consider using wcscpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(62,5): warning C4996: 'wcscpy': This function or variable may be unsafe. Consider using wcscpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(63,5): warning C4996: 'wcscat': This function or variable may be unsafe. Consider using wcscat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(65,5): warning C4996: 'wcscat': This function or variable may be unsafe. Consider using wcscat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(70,58): warning C4273: sending_message: несовместимое связывание dll
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(38,39): message : см. предыдущее определение "sending_message"
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(72,28): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(81,9): warning C4996: 'wcscpy': This function or variable may be unsafe. Consider using wcscpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(89,30): warning C4273: sending_message_server: несовместимое связывание dll
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(41,39): message : см. предыдущее определение "sending_message_server"
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(90,5): warning C4996: 'wcscpy': This function or variable may be unsafe. Consider using wcscpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(91,5): warning C4996: 'wcscat': This function or variable may be unsafe. Consider using wcscat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(92,5): warning C4996: 'wcscat': This function or variable may be unsafe. Consider using wcscat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(93,5): warning C4996: 'wcscat': This function or variable may be unsafe. Consider using wcscat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(100,23): warning C4273: Receiving_Chek: несовместимое связывание dll
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(42,39): message : см. предыдущее определение "Receiving_Chek"
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(111,21): warning C4273: close_handle: несовместимое связывание dll
+D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\clientdll\dllmain.cpp(44,39): message : см. предыдущее определение "close_handle"
+     Создается библиотека D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\x64\Debug\clientdll.lib и объект D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\x64\Debug\clientdll.exp
+  clientdll.vcxproj -> D:\Рабочий стол\сданы\5 семестр\SPO\лабы\курс\курс\x64\Debug\clientdll.dll

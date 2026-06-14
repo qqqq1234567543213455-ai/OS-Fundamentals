@@ -1,0 +1,10 @@
+﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(513,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (Client.vcxproj, lb4.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  server.cpp
+C:\Users\snachi\Desktop\сданы\SPO\лабы\курс\курс\lb4\server.cpp(70,12): warning C4267: аргумент: преобразование из "size_t" в "DWORD"; возможна потеря данных
+C:\Users\snachi\Desktop\сданы\SPO\лабы\курс\курс\lb4\server.cpp(75,12): warning C4267: аргумент: преобразование из "size_t" в "DWORD"; возможна потеря данных
+C:\Users\snachi\Desktop\сданы\SPO\лабы\курс\курс\lb4\server.cpp(100,20): warning C4267: аргумент: преобразование из "size_t" в "DWORD"; возможна потеря данных
+C:\Users\snachi\Desktop\сданы\SPO\лабы\курс\курс\lb4\server.cpp(119,20): warning C4267: аргумент: преобразование из "size_t" в "DWORD"; возможна потеря данных
+C:\Users\snachi\Desktop\сданы\SPO\лабы\курс\курс\lb4\server.cpp(163,12): warning C4267: аргумент: преобразование из "size_t" в "DWORD"; возможна потеря данных
+C:\Users\snachi\Desktop\сданы\SPO\лабы\курс\курс\lb4\server.cpp(196,28): warning C4267: аргумент: преобразование из "size_t" в "DWORD"; возможна потеря данных
+C:\Users\snachi\Desktop\сданы\SPO\лабы\курс\курс\lb4\server.cpp(189,11): warning C4101: CurrentMessageLenght: неиспользованная локальная переменная
+  lb4.vcxproj -> C:\Users\snachi\Desktop\сданы\SPO\лабы\курс\курс\x64\Debug\server.exe

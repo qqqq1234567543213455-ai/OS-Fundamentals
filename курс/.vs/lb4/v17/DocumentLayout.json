@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA83C8-CA1B-4ED6-87D8-4EEEC8E6588F}|\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430.csproj|D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4AA83C8-CA1B-4ED6-87D8-4EEEC8E6588F}|\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430.csproj|solutionrelative:\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA83C8-CA1B-4ED6-87D8-4EEEC8E6588F}|\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430.csproj|D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA83C8-CA1B-4ED6-87D8-4EEEC8E6588F}|\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430.csproj|solutionrelative:\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA83C8-CA1B-4ED6-87D8-4EEEC8E6588F}|\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430.csproj|d:\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\spo\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4AA83C8-CA1B-4ED6-87D8-4EEEC8E6588F}|\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430.csproj|solutionrelative:\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B60904-0681-4230-AB73-791C256594E2}|lb4\\lb4.vcxproj|D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\lb4\\server.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A7B60904-0681-4230-AB73-791C256594E2}|lb4\\lb4.vcxproj|solutionrelative:lb4\\server.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{905F2D11-B719-491A-A3C8-A4F70678B3E9}|clientdll\\clientdll.vcxproj|D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\clientdll\\dllmain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{905F2D11-B719-491A-A3C8-A4F70678B3E9}|clientdll\\clientdll.vcxproj|solutionrelative:clientdll\\dllmain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA83C8-CA1B-4ED6-87D8-4EEEC8E6588F}|\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430.csproj|D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA83C8-CA1B-4ED6-87D8-4EEEC8E6588F}|\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430.csproj|solutionrelative:\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA83C8-CA1B-4ED6-87D8-4EEEC8E6588F}|\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430.csproj|D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA83C8-CA1B-4ED6-87D8-4EEEC8E6588F}|\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430.csproj|solutionrelative:\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "server.cpp",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\lb4\\server.cpp",
+              "RelativeDocumentMoniker": "lb4\\server.cpp",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\lb4\\server.cpp",
+              "RelativeToolTip": "lb4\\server.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-11T19:40:29.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "first.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs",
+              "RelativeDocumentMoniker": "\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs",
+              "RelativeToolTip": "\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T19:39:07.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "first.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs",
+              "RelativeDocumentMoniker": "\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\first.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T19:39:05.252Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "second.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs",
+              "RelativeDocumentMoniker": "\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs",
+              "RelativeToolTip": "\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAIAwwDsAAABxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T19:38:40.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "second.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs",
+              "RelativeDocumentMoniker": "\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\second.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T19:38:33.081Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\Program.cs",
+              "RelativeDocumentMoniker": "\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\Program.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\Program.cs",
+              "RelativeToolTip": "\u043F\u0440\u0438\u043B\u043E\u0436\u0443\u0445\u0430\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T19:38:17.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dllmain.cpp",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\clientdll\\dllmain.cpp",
+              "RelativeDocumentMoniker": "clientdll\\dllmain.cpp",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\SPO\\\u043B\u0430\u0431\u044B\\\u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\\clientdll\\dllmain.cpp",
+              "RelativeToolTip": "clientdll\\dllmain.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAD0AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-11T19:38:11.777Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

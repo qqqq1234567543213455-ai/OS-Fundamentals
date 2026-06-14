@@ -1,0 +1,3 @@
+﻿  CatalogServer.cpp
+D:\Универ и заказы\Лабы и курсачи\Заказы\Основы ОС Егоров\Вариант 7\lb4\CatalogServer\CatalogServer.cpp(44,20): warning C4101: FreeSpace: неиспользованная локальная переменная
+  CatalogServer.vcxproj -> D:\Универ и заказы\Лабы и курсачи\Заказы\Основы ОС Егоров\Вариант 7\lb4\Debug\CatalogServer.exe
